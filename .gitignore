@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# MediaPipe models (too big for GitHub usually, but small enough here if we want, 
+# however best to exclude if using larger tasks later)
+# hand_landmarker.task
+
+# Project specific
+rehab_session_*.csv
+Project_Report_GestuRehab.txt
+Project_Report_GestuRehab.md
